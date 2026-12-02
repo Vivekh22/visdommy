@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visprisca | Affiliate Marketing, Meta Ads & Freelancing</title>
+<meta name="description" content="Visprisca Growth — learn and launch affiliate marketing, Meta (Facebook & Instagram) ads and freelancing.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF8F4; --ink:#0A0A0A; --muted:rgba(29,29,31,.65); --line:rgba(10,10,10,.08);
+  --blue:#1D4ED8; --purple:#8B5CF6; --orange:#E0812F; --card:#FFFFFF;
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.02}
+.accent{color:var(--blue)}
+.grad{background:linear-gradient(90deg,var(--blue),var(--purple) 50%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#3a3a3c}
+
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.logo i{width:32px;height:32px;border-radius:9px;background:#0A0A0A;display:grid;place-items:center}
+.links{display:flex;gap:30px;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.right{display:flex;align-items:center;gap:20px;font-size:14px;color:#3a3a3c}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s,box-shadow .15s}
+.btn-dark{background:#111;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.btn-dark:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.btn-ghost{font-weight:600}
+.btn-ghost:hover{color:var(--blue)}
+.menu-btn{display:none;background:none;border:0;font-size:24px;cursor:pointer}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;text-align:center;padding:110px 0 120px}
+.rays{position:absolute;inset:-40% -20% auto;height:180%;background:repeating-conic-gradient(from 0deg at 50% 62%,rgba(10,10,10,.06) 0deg .25deg,transparent .25deg 6deg);mask-image:radial-gradient(ellipse at 50% 60%,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 60%,#000 20%,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(46px,8vw,92px);font-weight:900;margin:26px auto 28px;max-width:960px}
+.hero p.lead{font-size:clamp(17px,2vw,22px);color:#333;max-width:720px;margin:0 auto 38px}
+.cta-row{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:46px}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:500;color:#333}
+
+section{padding:100px 0;scroll-margin-top:60px}
+.sec-head h2{font-size:clamp(38px,5.5vw,64px);font-weight:900}
+.sec-head p{color:var(--muted);font-size:18px;max-width:640px;margin-top:18px}
+
+/* SERVICE CARDS */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px;transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(29,78,216,.10)}
+.card .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:22px}
+.card h3{font-size:26px;font-weight:800;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15.5px}
+.card ul{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:14.5px}
+.card li::before{content:"✓";color:var(--blue);font-weight:700;margin-right:10px}
+.card .more{display:inline-block;margin-top:22px;font-weight:600;color:var(--blue)}
+.glow{position:absolute;width:220px;height:220px;border-radius:50%;filter:blur(60px);opacity:.35;right:-70px;top:-70px}
+
+/* DEEP SECTIONS */
+.deep{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:start;margin-top:48px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.step b.n{flex:none;width:34px;height:34px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center;font-size:14px}
+.step h4{font-size:16.5px;margin-bottom:4px}
+.step p{color:var(--muted);font-size:14.5px}
+.panel{background:linear-gradient(160deg,#EEF3FF,#F6F0FF 55%,#FFF4EA);border:1px solid var(--line);border-radius:28px;padding:34px}
+.panel h4{font-family:Archivo,sans-serif;font-size:20px;margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini{background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mini strong{display:block;font-size:14.5px;margin-bottom:2px}
+.mini span{font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:500}
+.note{margin-top:20px;font-size:13.5px;color:var(--muted);border-left:3px solid var(--blue);padding-left:12px}
+
+/* FUNNEL */
+.funnel{display:grid;gap:10px;margin-top:4px}
+.f-row{border-radius:14px;padding:14px 18px;color:#fff;display:flex;justify-content:space-between;align-items:center;font-size:14px;margin:0 auto;width:100%}
+.f-row b{font-family:Archivo,sans-serif;font-size:16px}
+.f1{background:var(--blue)}.f2{background:#5B5BE6;width:88%}.f3{background:var(--purple);width:76%}.f4{background:var(--orange);width:64%}
+
+/* HOW */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.how .card .big{font-family:Archivo,sans-serif;font-size:56px;font-weight:900;color:#E9E6E0;line-height:1}
+
+/* TOOLS */
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+.tool{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.tool h3{font-size:22px;margin-bottom:6px}
+.tool > p{color:var(--muted);font-size:14.5px;margin-bottom:20px}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-size:13px;font-weight:600;color:#3a3a3c}
+.field input{font:inherit;padding:12px 14px;border:1px solid rgba(10,10,10,.14);border-radius:12px;background:#FCFBF9;outline:none}
+.field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result{margin-top:8px;background:#0A0A0A;color:#fff;border-radius:16px;padding:18px 20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result div span{display:block;font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.06em;text-transform:uppercase}
+.result div b{font-family:Archivo,sans-serif;font-size:24px}
+
+/* FAQ */
+.faq{max-width:860px;margin:50px auto 0}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-size:22px;color:var(--blue);line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:12px;font-size:15px}
+
+/* CTA + FOOTER */
+.cta{text-align:center;background:#0A0A0A;color:#fff;border-radius:36px;padding:90px 30px;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(36px,5vw,60px);font-weight:900}
+.cta p{color:rgba(255,255,255,.7);margin:18px auto 34px;max-width:560px;font-size:18px}
+.cta .btn-light{background:#fff;color:#111}
+.cta .rays{background:repeating-conic-gradient(from 0deg at 50% 100%,rgba(255,255,255,.07) 0deg .25deg,transparent .25deg 6deg)}
+footer{padding:70px 0 40px;border-top:1px solid var(--line);margin-top:100px}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.fgrid h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;color:#3a3a3c}
+.fgrid a{display:block;color:var(--muted);font-size:14.5px;margin-bottom:9px}
+.fgrid a:hover{color:var(--ink)}
+.wordmark{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(60px,14vw,190px);letter-spacing:-.04em;text-align:center;margin-top:60px;line-height:.9;background:linear-gradient(180deg,#0A0A0A,#D9D5CE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.copy{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:30px;flex-wrap:wrap;gap:10px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .links{display:none}.menu-btn{display:block}
+  .links.open{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--bg);padding:20px 24px;border-bottom:1px solid var(--line);gap:16px}
+  .right .signin{display:none}
+  .cards,.how,.tools{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:34px}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){.grid2,.row2{grid-template-columns:1fr}.right .btn-dark{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 6l5 12 4-9 5 9"/></svg></i>Visprisca</a>
+      <div class="links" id="links">
+        <a href="#top">Home</a>
+        <a href="#affiliate">Affiliate Marketing</a>
+        <a href="#meta">Meta Ads</a>
+        <a href="#freelance">Freelancing</a>
+        <a href="#tools">Free tools</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="right">
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="signin">Sign in</a>
+        <a href="#contact" class="btn btn-dark">Get started</a>
+        <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="rays"></div>
+  <div class="wrap">
+    <div class="eyebrow">Affiliate Marketing · Meta Ads · Freelancing</div>
+    <h1>Earn online. Run ads that <span class="accent">pay back.</span> Work <span class="accent">FREE.</span></h1>
+    <p class="lead">Visprisca Growth helps you build income online — promote products as an affiliate, scale with Facebook &amp; Instagram ads, and turn your skills into freelance clients.</p>
+    <div class="cta-row">
+      <a href="#services" class="btn btn-dark">Start growing</a>
+      <a href="#tools" class="btn-ghost">Try the free calculators ›</a>
+    </div>
+    <div class="pills">
+      <span class="pill">💸 Affiliate programs</span>
+      <span class="pill">📣 Facebook &amp; Instagram ads</span>
+      <span class="pill">🧑‍💻 Freelance clients</span>
+      <span class="pill">📊 ROAS-first thinking</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Everything you need.<br><span class="grad">Nothing you don't.</span></h2>
+      <p>Three proven ways to earn online. Start with one, combine all three as you grow.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="glow" style="background:var(--blue)"></div>
+        <div class="ico" style="background:#EEF3FF">💸</div>
+        <h3>Affiliate Marketing</h3>
+        <p>Recommend products you trust and earn a commission on every sale made through your link.</p>
+        <ul><li>Pick a niche &amp; programs</li><li>Content, SEO &amp; paid traffic</li><li>Track clicks &amp; conversions</li></ul>
+        <a href="#affiliate" class="more">Learn more ›</a>
+      </div>
+      <div class="card reveal">
+        <div class="glow" style="background:var(--purple)"></div>
+        <div class="ico" style="background:#F4EEFF">📣</div>
+        <h3>Meta Ads</h3>
+        <p>Reach the right people on Facebook, Instagram, Messenger and Audience Network — and measure what returns.</p>
+        <ul><li>Campaign &amp; audience setup</li><li>Pixel + Conversions API</li><li>Creative testing &amp; scaling</li></ul>
+        <a href="#meta" class="more">Learn more ›</a>
+      </div>
+      <div class="card reveal">
+        <div class="glow" style="background:var(--orange)"></div>
+        <div class="ico" style="background:#FFF3E8">🧑‍💻</div>
+        <h3>Freelancing</h3>
+        <p>Package your skills into clear services, win clients and build steady, independent income.</p>
+        <ul><li>Profile &amp; portfolio</li><li>Proposals that win</li><li>Pricing &amp; client retention</li></ul>
+        <a href="#freelance" class="more">Learn more ›</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AFFILIATE -->
+<section id="affiliate" class="deep">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag" style="background:#EEF3FF;color:var(--blue)">Affiliate Marketing</span>
+      <h2>Sell what you love.<br><span class="accent">Earn on every sale.</span></h2>
+      <p>Affiliate marketing is performance-based: a brand pays you a commission when someone buys (or signs up) through your unique tracking link. No inventory, no shipping, no customer support.</p>
+    </div>
+    <div class="split">
+      <div class="steps reveal">
+        <div class="step"><b class="n">1</b><div><h4>Choose a niche</h4><p>Pick a topic you understand and where people actively buy — tech, finance, fitness, education, software tools.</p></div></div>
+        <div class="step"><b class="n">2</b><div><h4>Join affiliate programs</h4><p>Apply to marketplaces and networks, or directly to brands. Compare commission rate, cookie duration and payout terms.</p></div></div>
+        <div class="step"><b class="n">3</b><div><h4>Create helpful content</h4><p>Reviews, comparisons, tutorials, short videos and email newsletters that genuinely help the buyer decide.</p></div></div>
+        <div class="step"><b class="n">4</b><div><h4>Drive traffic</h4><p>Organic (SEO, YouTube, Instagram) or paid (Meta, Google) — paid traffic only works when the numbers add up.</p></div></div>
+        <div class="step"><b class="n">5</b><div><h4>Track, test, scale</h4><p>Use sub-IDs and UTM tags to see which page, post or ad converts — then double down on winners.</p></div></div>
+      </div>
+      <div class="panel reveal">
+        <h4>Commission models you'll meet</h4>
+        <div class="grid2">
+          <div class="mini"><strong>CPS / Rev-share</strong><span>A % of each sale</span></div>
+          <div class="mini"><strong>CPA</strong><span>Fixed payout per action</span></div>
+          <div class="mini"><strong>CPL</strong><span>Paid per qualified lead</span></div>
+          <div class="mini"><strong>Recurring</strong><span>Monthly cut on subscriptions</span></div>
+        </div>
+        <h4 style="margin-top:26px">Where affiliates find programs</h4>
+        <div class="chips">
+          <span class="chip">Amazon Associates</span><span class="chip">Flipkart Affiliate</span><span class="chip">ClickBank</span><span class="chip">Impact</span><span class="chip">CJ Affiliate</span><span class="chip">ShareASale</span><span class="chip">SaaS partner programs</span><span class="chip">Brand-direct</span>
+        </div>
+        <p class="note">Always disclose affiliate links to your audience and follow each program's rules on paid ads and brand-name bidding.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- META ADS -->
+<section id="meta" class="deep">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag" style="background:#F4EEFF;color:#6D3FE0">Meta Ads</span>
+      <h2>Ads that find buyers.<br><span class="grad">Not just viewers.</span></h2>
+      <p>Meta Ads put your offer in front of people on Facebook, Instagram, Messenger and the Audience Network. The goal isn't likes — it's profitable results you can measure.</p>
+    </div>
+    <div class="split">
+      <div class="panel reveal">
+        <h4>A full-funnel campaign</h4>
+        <div class="funnel">
+          <div class="f-row f1"><b>Awareness</b><span>Reels, video views, reach</span></div>
+          <div class="f-row f2"><b>Traffic &amp; Engagement</b><span>Clicks, landing page views</span></div>
+          <div class="f-row f3"><b>Leads</b><span>Instant forms, WhatsApp, sign-ups</span></div>
+          <div class="f-row f4"><b>Sales</b><span>Purchases, retargeting</span></div>
+        </div>
+        <h4 style="margin-top:26px">Metrics that matter</h4>
+        <div class="chips">
+          <span class="chip">CPM</span><span class="chip">CTR</span><span class="chip">CPC</span><span class="chip">CPA / CPL</span><span class="chip">Conversion rate</span><span class="chip">ROAS</span><span class="chip">Frequency</span>
+        </div>
+      </div>
+      <div class="steps reveal">
+        <div class="step"><b class="n">1</b><div><h4>Set up tracking first</h4><p>Business Manager, ad account, Meta Pixel and the Conversions API — so every lead and sale is counted.</p></div></div>
+        <div class="step"><b class="n">2</b><div><h4>Choose the right objective</h4><p>Match the campaign objective to the result you actually want: awareness, traffic, engagement, leads, app or sales.</p></div></div>
+        <div class="step"><b class="n">3</b><div><h4>Define the audience</h4><p>Broad targeting, interests, custom audiences from visitors and customers, and lookalikes of your best buyers.</p></div></div>
+        <div class="step"><b class="n">4</b><div><h4>Test creatives</h4><p>Hooks in the first 3 seconds, UGC-style video, carousels and clear offers. Test several, keep the winners.</p></div></div>
+        <div class="step"><b class="n">5</b><div><h4>Optimise &amp; scale</h4><p>Cut what doesn't convert, raise budgets gradually on what does, and retarget warm audiences.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREELANCING -->
+<section id="freelance" class="deep">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag" style="background:#FFF3E8;color:#C2641A">Freelancing</span>
+      <h2>Your skills.<br><span class="accent">Your clients. Your rules.</span></h2>
+      <p>Freelancing turns what you already know — design, development, writing, ads, video — into paid projects with clients anywhere in the world.</p>
+    </div>
+    <div class="split">
+      <div class="steps reveal">
+        <div class="step"><b class="n">1</b><div><h4>Pick a sellable skill</h4><p>Choose one service clients already pay for, and describe it as an outcome — "Meta ads that bring leads", not "I know Facebook".</p></div></div>
+        <div class="step"><b class="n">2</b><div><h4>Build proof</h4><p>2–3 strong portfolio samples or case studies beat a long list. Do a sample project if you're just starting.</p></div></div>
+        <div class="step"><b class="n">3</b><div><h4>Get visible</h4><p>A clean profile on freelance marketplaces, an active LinkedIn, and a simple one-page website.</p></div></div>
+        <div class="step"><b class="n">4</b><div><h4>Write proposals that win</h4><p>Short, specific to the client's problem, with a clear plan, timeline and one relevant example.</p></div></div>
+        <div class="step"><b class="n">5</b><div><h4>Deliver &amp; retain</h4><p>Clear scope, on-time delivery and regular updates turn one-off gigs into monthly retainers and referrals.</p></div></div>
+      </div>
+      <div class="panel reveal">
+        <h4>In-demand freelance services</h4>
+        <div class="grid2">
+          <div class="mini"><strong>Meta &amp; Google Ads</strong><span>Campaign setup &amp; management</span></div>
+          <div class="mini"><strong>Web development</strong><span>Landing pages, sites, apps</span></div>
+          <div class="mini"><strong>Content &amp; copy</strong><span>Blogs, ad copy, emails</span></div>
+          <div class="mini"><strong>Design &amp; video</strong><span>Creatives, reels, branding</span></div>
+          <div class="mini"><strong>SEO</strong><span>Audits, on-page, content</span></div>
+          <div class="mini"><strong>AI automation</strong><span>Chatbots, workflows</span></div>
+        </div>
+        <h4 style="margin-top:26px">Where to find clients</h4>
+        <div class="chips">
+          <span class="chip">Upwork</span><span class="chip">Fiverr</span><span class="chip">Freelancer</span><span class="chip">LinkedIn</span><span class="chip">Toptal</span><span class="chip">Referrals</span><span class="chip">Cold outreach</span>
+        </div>
+        <p class="note">Pricing models: hourly, fixed-price per project, or monthly retainer. Retainers give the most predictable income.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="deep">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>How it works.<br><span class="accent">Three steps.</span></h2></div>
+    <div class="how">
+      <div class="card reveal"><div class="big">01</div><h3 style="margin-top:14px">Learn</h3><p>Understand the model — affiliate commissions, ad funnels, or freelance services — before spending a rupee.</p></div>
+      <div class="card reveal"><div class="big">02</div><h3 style="margin-top:14px">Launch</h3><p>Set up your links, ad account or freelance profile, and run your first small, measurable test.</p></div>
+      <div class="card reveal"><div class="big">03</div><h3 style="margin-top:14px">Scale</h3><p>Keep what returns, cut what doesn't, and reinvest profits into the channel that works best.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools" class="deep">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Free tools.<br><span class="grad">No sign-up.</span></h2><p>Quick calculators to check whether an affiliate offer or ad campaign makes money.</p></div>
+    <div class="tools">
+      <div class="tool reveal">
+        <h3>Affiliate earnings</h3>
+        <p>Estimate monthly commission from your traffic.</p>
+        <div class="row2">
+          <div class="field"><label>Monthly clicks</label><input id="a-clicks" type="number" value="5000"></div>
+          <div class="field"><label>Conversion rate (%)</label><input id="a-cr" type="number" value="2" step="0.1"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Avg. order value (₹)</label><input id="a-aov" type="number" value="1500"></div>
+          <div class="field"><label>Commission (%)</label><input id="a-com" type="number" value="8" step="0.5"></div>
+        </div>
+        <div class="result"><div><span>Sales / month</span><b id="a-sales">–</b></div><div><span>Commission / month</span><b id="a-earn">–</b></div></div>
+      </div>
+      <div class="tool reveal">
+        <h3>Meta Ads ROAS</h3>
+        <p>See if your ad spend pays back.</p>
+        <div class="row2">
+          <div class="field"><label>Ad spend (₹)</label><input id="m-spend" type="number" value="20000"></div>
+          <div class="field"><label>CPC (₹)</label><input id="m-cpc" type="number" value="8" step="0.5"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Conversion rate (%)</label><input id="m-cr" type="number" value="2.5" step="0.1"></div>
+          <div class="field"><label>Revenue per sale (₹)</label><input id="m-rev" type="number" value="1200"></div>
+        </div>
+        <div class="result"><div><span>ROAS</span><b id="m-roas">–</b></div><div><span>Cost per sale</span><b id="m-cpa">–</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="deep">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:center"><h2>Questions, <span class="accent">answered.</span></h2></div>
+    <div class="faq">
+      <details><summary>Do I need money to start affiliate marketing?</summary><p>Not necessarily. You can start with free organic traffic — a blog, YouTube or Instagram. Paid ads speed things up but need a budget and careful tracking.</p></details>
+      <details><summary>Can I run Meta ads directly to affiliate links?</summary><p>Some programs allow it, many don't. Check each program's terms. A safer route is sending ads to your own landing page or content, then linking to the offer.</p></details>
+      <details><summary>What is a good ROAS for Meta ads?</summary><p>It depends on your margins. Break-even ROAS = 1 ÷ profit margin. If your margin is 40%, you need a ROAS above 2.5 to make a profit.</p></details>
+      <details><summary>How long does it take to get the first freelance client?</summary><p>It varies with skill, niche and effort. A focused profile, a few solid portfolio pieces and consistent, personalised proposals usually shorten the wait.</p></details>
+      <details><summary>Can I combine all three?</summary><p>Yes — and they fit together well. Meta Ads skills can be sold as a freelance service, and the same skills can drive traffic to your own affiliate offers.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div class="rays"></div>
+      <div style="position:relative">
+        <h2>Ready to grow with Visprisca?</h2>
+        <p>Tell us where you want to start — affiliate marketing, Meta Ads or freelancing — and we'll help you plan the first steps.</p>
+        <div class="cta-row">
+          <a href="https://visprisca.com" class="btn btn-light">Get started</a>
+          <a href="https://visprisca.com" class="btn-ghost" style="color:#fff">Visit visprisca.com ›</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a href="#top" class="logo" style="margin-bottom:14px"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 6l5 12 4-9 5 9"/></svg></i>Visprisca</a>
+        <p style="color:var(--muted);font-size:14.5px;max-width:300px">Affiliate marketing, Meta Ads and freelancing — practical growth for creators, marketers and small businesses.</p>
+      </div>
+      <div><h5>Services</h5><a href="#affiliate">Affiliate Marketing</a><a href="#meta">Meta Ads</a><a href="#freelance">Freelancing</a></div>
+      <div><h5>Resources</h5><a href="#tools">Free tools</a><a href="#faq">FAQ</a></div>
+      <div><h5>Company</h5><a href="https://visprisca.com">visprisca.com</a><a href="#contact">Contact</a></div>
+    </div>
+    <div class="wordmark">VISPRISCA</div>
+    <div class="copy"><span>© 2026 Visprisca. All rights reserved.</span><span>Bengaluru, India</span></div>
+  </div>
+</footer>
+
+<script>
+const inr = n => "₹" + Math.round(n).toLocaleString("en-IN");
+const v = id => parseFloat(document.getElementById(id).value) || 0;
+function calc(){
+  const sales = v("a-clicks") * v("a-cr") / 100;
+  document.getElementById("a-sales").textContent = Math.round(sales).toLocaleString("en-IN");
+  document.getElementById("a-earn").textContent = inr(sales * v("a-aov") * v("a-com") / 100);
+  const clicks = v("m-cpc") ? v("m-spend") / v("m-cpc") : 0;
+  const conv = clicks * v("m-cr") / 100;
+  const rev = conv * v("m-rev");
+  document.getElementById("m-roas").textContent = v("m-spend") ? (rev / v("m-spend")).toFixed(2) + "x" : "–";
+  document.getElementById("m-cpa").textContent = conv ? inr(v("m-spend") / conv) : "–";
+}
+document.querySelectorAll(".tool input").forEach(i => i.addEventListener("input", calc));
+calc();
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+document.querySelectorAll("#links a").forEach(a => a.addEventListener("click", () => document.getElementById("links").classList.remove("open")));
+</script>
+</body>
+</html>
